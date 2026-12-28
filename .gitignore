@@ -1,0 +1,10 @@
+# Secrets and runtime data
+.env
+*.key
+Context/Chat_*_Context.json
+Context/uploads/
+poorcode.log
+.poorcode_checkpoints/
+.poorcode_skills/
+__pycache__/
+*.pyc
