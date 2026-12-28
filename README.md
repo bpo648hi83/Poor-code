@@ -2,6 +2,12 @@
 
 [Русский](#русский) · [English](#english)
 
+## Скриншоты / Screenshots
+
+![Poor Code — screenshot 1](images/one.jpg)
+
+![Poor Code — screenshot 2](images/two.jpg)
+
 ---
 
 ## Русский
